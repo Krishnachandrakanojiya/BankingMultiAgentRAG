@@ -1,0 +1,1 @@
+Banking risk assessment must include compliance risk, operational risk, fraud risk, credit exposure, and customer impact. High-risk actions should be paused until required review steps are complete.

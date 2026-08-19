@@ -1,0 +1,1 @@
+High-value international transactions, unusual merchant activity, and rapid transaction velocity should be reviewed for fraud risk. Manual review is recommended when multiple suspicious indicators are detected.

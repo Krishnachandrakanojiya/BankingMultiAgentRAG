@@ -1,0 +1,11 @@
+chromadb==1.0.20
+semantic-kernel==1.37.0
+python-docx==1.2.0
+mssql-python==1.9.0
+python-dotenv
+pydantic
+pytest
+pytest-asyncio
+azure-storage-blob
+openai
+pyodbc
